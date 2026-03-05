@@ -1,0 +1,15 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+.packages/
